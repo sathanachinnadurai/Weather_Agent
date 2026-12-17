@@ -1,0 +1,29 @@
+2026-12-16 12:57:57,124 INFO Fetching weather from Open-Meteo
+2026-12-16 13:00:44,991 INFO Fetching weather from Open-Meteo
+2026-12-16 13:02:02,347 INFO Error: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=13.0827&longitude=80.2707&timezone=Asia%2FKolkata&current=temperature_2m%2Capparent_temperature%2Crelative_humidity_2m%2Cprecipitation%2Cweather_code%2Cwind_speed_10m%2Cwind_gusts_10m&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cweather_code%2Cwind_gusts_10m%2Cuv_index%2Cvisibility&forecast_hours=12&daily=sunrise%2Csunset&forecast_days=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.open-meteo.com', port=443) at 0x2771b09c190>, 'Connection to api.open-meteo.com timed out. (connect timeout=20)'))
+2026-12-16 13:16:20,832 INFO Fetching weather from Open-Meteo
+2026-12-16 13:16:22,878 INFO Asking Groq for travel advice
+2026-12-16 13:16:25,854 INFO   openai/gpt-oss-120b: working
+2026-12-16 14:38:43,071 INFO Fetching weather from Open-Meteo
+2026-12-16 14:38:44,531 INFO Asking Groq for travel advice
+2026-12-16 14:40:25,146 INFO Send attempt 1 failed: Connection unexpectedly closed
+2026-12-16 14:40:52,439 INFO Send attempt 2 failed: Connection unexpectedly closed
+2026-12-16 14:41:19,751 INFO Error: Connection unexpectedly closed
+2026-12-16 14:41:27,120 INFO Fetching weather from Open-Meteo
+2026-12-16 14:41:28,387 INFO Asking Groq for travel advice
+2026-12-16 14:41:58,454 INFO Send attempt 1 failed: Connection unexpectedly closed
+2026-12-16 14:42:25,976 INFO Send attempt 2 failed: Connection unexpectedly closed
+2026-12-16 14:42:32,332 INFO Error: Connection unexpectedly closed
+2026-12-16 14:43:14,322 INFO Fetching weather from Open-Meteo
+2026-12-16 14:43:15,709 INFO Asking Groq for travel advice
+2026-12-16 14:45:48,370 INFO Fetching weather from Open-Meteo
+2026-12-16 14:45:49,752 INFO Asking Groq for travel advice
+2026-12-16 14:45:51,211 INFO LLM step failed, using fallback: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/models
+2026-12-16 14:47:10,136 INFO Fetching weather from Open-Meteo
+2026-12-16 14:48:32,779 INFO Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-12-17 11:00:37,269 INFO Fetching weather from Open-Meteo
+2026-12-17 11:00:38,799 INFO Asking Groq for travel advice
+2026-12-17 11:00:39,963 INFO LLM step failed, using fallback: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/models
+2026-12-17 11:00:57,398 INFO Send attempt 1 failed: Connection unexpectedly closed
+2026-12-17 11:01:03,818 INFO Send attempt 2 failed: Connection unexpectedly closed
+2026-12-17 11:01:10,111 INFO Error: Connection unexpectedly closed
